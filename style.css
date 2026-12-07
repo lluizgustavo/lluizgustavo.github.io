@@ -278,60 +278,6 @@ header {
     padding-right: 0;
 }
 
-footer {
-    padding: 7px;
-    display: flex;
-    font-family: "Satoshi", sans-serif;
-    border: 2px solid rgb(71, 71, 71);
-    border-radius: 10px;
-    width: 55%;
-    margin-top: 10px;
-    margin-right: 0;
-    margin-bottom: 0;
-    margin-left: 50px;
-}
-
-footer div {
-    border-right: 2px solid rgb(71, 71, 71);
-    padding-left: 15px;
-    padding-right: 15px;
-    flex: 1; 
-}
-
-footer div:last-child{
-    border-right: none;
-    padding-right: 0;
-}
-
-footer div .footer-titles {
-    font-size: 15px;
-    padding: 0;
-    margin:0;
-    color: rgb(189, 156, 67);
-    width: fit-content;
-    border-right: none;
-}
-
-footer div p {
-    font-size: 13px;
-    line-height: 1.0;
-    margin-top: 4px;
-    color: aliceblue;
-}
-
-footer .footer-card {
-    align-items: center;
-
-}
-
-.footer-card {
-    width: 20px;
-    border: 1px solid rgb(189, 156, 67);
-    border-radius: 10px;
-    padding: 13px;
-    margin-left: 10px;
-}
-
 .hero {
     margin: auto 0;
     padding-left: 30px;
@@ -344,7 +290,6 @@ footer .footer-card {
 .hero-image {
     flex: 40%px;
     display:flex;
-    justify-content:flex-end;
     margin: 0;
     padding: 0;
 }
@@ -399,12 +344,10 @@ footer .footer-card {
 @media (max-width: 1280px) and (min-width: 992px) {
     nav {
         padding: 10px;
-
     }
 
     body {
         margin-top: 5px;
-
     }
 
     #my-logo-image {
@@ -478,20 +421,6 @@ footer .footer-card {
         padding-bottom: 0;
     }
 
-    footer {
-        padding: 7px;
-        padding-bottom: 0;
-        display: flex;
-        font-family: "Satoshi", sans-serif;
-        border: 2px solid rgb(71, 71, 71);
-        border-radius: 10px;
-        width: 55%;
-        margin-top: 10px;
-        margin-right: 0;
-        margin-bottom: 0;
-        margin-left: 5%;
-    }
-
     .card {
     padding: 1px;
     padding-left: 10px;
@@ -509,26 +438,6 @@ footer .footer-card {
     .card-image {
     width: 25px;
     padding-right: 8px;
-    }
-    
-    .footer-container {
-        padding: 5px;
-        width: 50%;
-        margin-left: 5%;   
-    }
-
-    footer div .footer-titles {
-    font-size: 14px;
-    padding: 0;
-    margin:0;
-    color: rgb(189, 156, 67);
-    width: fit-content;
-    border-right: none;
-    }
-
-    footer div p {
-        font-size: 12px;
-        margin-top: 4px;
     }
 
     .hero-image {
@@ -711,44 +620,54 @@ footer .footer-card {
     
     main {
         width: 100%;
-    }
-
-    nav {
-        width: 100%;
-        justify-content: center;
+        display: flex;
         flex-direction: column;
-        padding: 5px;
+    }
+
+    header {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        padding: 10px;
     }
 
     .nav-container {
-        width: 100%;
-        justify-content: center;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-right: 0;
     }
 
-    .nav-container {
-        justify-content: center;
+    #my-logo-image {
+    width: 50px;
+    margin: 0;
     }
 
     .nav-container p {
         display: none;
     }
 
-    #my-logo-image {
-        width: 50px;
-        margin-bottom: 15px;
+    #contact {
+    font-size: 13px;
+    white-space: nowrap;
     }
 
     .nav-image {
         width: 35px;
     }
 
-    #contact {
-        font-size: 13px;
+    #contact div {
+        display: inline;
+        flex-wrap: nowrap;
+        width: fit-content;
     }
 
     .hero {
         flex-direction: column;
         align-items: center;
+        margin: auto;
+        gap: 20px;
+        padding-left: 0;
     }
 
     .main-content {
@@ -809,39 +728,113 @@ footer .footer-card {
         width: 20px;
     }
 
-    .hero {
-        flex-direction: column;
-        justify-items: center;
-        gap: 20px
-    }
-
     .hero-image {
         width: 100%;
         justify-content: center;
         order: -1;
     }
 
+    .hero-image img {
+        width: 80%;
+    }
+} 
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-sizing: border-box;
+    width: 75%;
+    margin: 10px auto 20px;
+    padding: 7px;
+    font-family: "Satoshi", sans-serif;
+    border: 2px solid rgb(71, 71, 71);
+    border-radius: 10px;
+}
+
+.footer-tags {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 2px solid rgb(71, 71, 71);
+}
+
+.footer-tags:last-child {
+    border-bottom: none;
+}
+
+.footer-card {
+    width: 15px;
+    padding: 10px;
+    border: 1px solid rgb(189, 156, 67);
+    border-radius: 10px;
+}
+
+.footer-tags .footer-titles {
+    font-size: 12px;
+    margin: 0;
+    color: rgb(189, 156, 67);
+}
+
+.footer-tags p {
+    font-size: 10px;
+    margin: 4px 0 0;
+}
+
+@media (min-width: 768px) {
     .footer-container {
-        display: flex;
         flex-direction: row;
-        justify-content: center;
-        width: 90%;
-        margin-left: 4%;
-        margin-right: 800%;
-        margin-top: 10px;
-        margin-bottom: 20px;
+        gap: 0;
+        width: 60%;
+        margin: 8px 0 0 5%;
     }
 
-    .footer-card {
-        width: 15px;
-        padding: 10px;
+    .footer-tags {
+        flex: 1;
+        display: grid;
+        grid-template-columns: auto 1fr;   /* ícone | textos */
+        column-gap: 12px;
+        align-items: center;
+        padding: 0 15px;
+        border-bottom: none;
+        border-right: 2px solid rgb(71, 71, 71);
     }
 
-    footer div .footer-titles {
-        font-size: 12px;
+    .footer-tags .footer-card {
+        grid-row: 1 / span 2;
     }
 
-    footer div p {
-        font-size: 10px;
+    .footer-tags .footer-titles {
+        align-self: end;
+        margin: 0;
     }
+
+    .footer-tags p:not(.footer-titles) {
+        align-self: start;
+        margin: 2px 0 0;
+    }
+
+    .footer-tags:last-child {
+        border-right: none;
+    }
+
+    .footer-card { width: 18px; }
+    .footer-tags .footer-titles { font-size: 14px; }
+    .footer-tags p { font-size: 12px; }
+}
+
+@media (min-width: 1280px) {
+    .footer-container {
+        width: 60%;
+        margin-left: 50px;
+    }
+
+    .hero-image img {
+        margin-right: 60px;
+    }
+
+    .footer-card { width: 20px; }
+    .footer-tags .footer-titles { font-size: 15px; }
+    .footer-tags p { font-size: 13px; }
 }
